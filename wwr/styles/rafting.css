@@ -1,5 +1,4 @@
 /* CSS VARIABLES */
-
 :root {
     --primary-color: #023047;
     --secondary-color: #219ebc;
@@ -10,209 +9,252 @@
     --body-font: Arial, Helvetica, sans-serif;
 }
 
-/* CSS RESET */
-
+/* GENERAL STYLES */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* BODY */
-
 body {
     font-family: var(--body-font);
     color: var(--primary-color);
-    background-color: #f5faff;
 }
 
-/* HEADER, MAIN AND FOOTER */
-
-header,
-main,
-footer {
-    width: 840px;
-    max-width: 100%;
-    margin: 0 auto;
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
 }
 
-/* HEADER - CSS GRID */
+p {
+    line-height: 1.5;
+}
 
+/* HEADER AND NAVIGATION */
 header {
+    max-width: 1000px;
+    margin: auto;
+    padding: 15px;
     display: grid;
     grid-template-columns: 150px 1fr;
     align-items: center;
-    background-color: var(--primary-color);
-    padding: 15px;
+    background: var(--accent2-color);
 }
-
-/* LOGO */
 
 .logo {
-    width: 120px;
-    height: auto;
+    width: 100px;
 }
-
-/* NAVIGATION - CSS FLEXBOX */
 
 nav {
     display: flex;
     justify-content: space-around;
-    align-items: center;
 }
 
 nav a {
+    display: block;
+    padding: 12px;
+    color: var(--primary-color);
     text-decoration: none;
-    color: white;
-    font-weight: bold;
-    padding: 12px 20px;
 }
 
 nav a:hover {
-    color: var(--primary-color);
-    background-color: var(--accent1-color);
+    background: var(--accent1-color);
 }
 
-/* HEADINGS */
-
-h1,
-h2 {
-    font-family: var(--heading-font);
-    color: var(--primary-color);
-    text-align: center;
+/* MAIN */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
 }
 
-/* HERO SECTION */
-
+/* HERO */
 .hero {
     position: relative;
 }
 
 .hero > img {
-    display: block;
     width: 100%;
-    height: auto;
+    height: 400px;
+    object-fit: cover;
 }
 
 .hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
-    padding: 16px;
+    padding: 15px;
     text-align: center;
-    background-color: var(--primary-color);
     color: white;
-    opacity: 0.9;
+    background: rgba(2, 48, 71, 0.75);
 }
 
 .hero article {
     position: absolute;
     bottom: 20px;
-    left: 20px;
-    right: 20px;
-    background-color: var(--accent2-color);
-    color: var(--primary-color);
+    left: 5%;
+    width: 90%;
     padding: 15px;
-    opacity: 0.95;
-    overflow: auto;
+    background: rgba(255, 255, 255, 0.9);
 }
 
 .hero article img {
     float: right;
-    width: 125px;
-    height: auto;
-    margin: 0 0 10px 15px;
-    border: 2px solid white;
+    width: 150px;
+    margin-left: 15px;
 }
 
-/* HISTORY SECTION - CSS GRID */
-
+/* HISTORY */
 .history {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 200px 1fr;
+    gap: 20px;
     align-items: center;
-    gap: 15px;
-    padding: 20px;
-    margin: 15px 0;
-    background-color: #eaf6fa;
+    margin: 40px 0;
 }
 
 .history h2 {
     grid-column: 1 / 4;
-    margin-bottom: 5px;
-}
-
-.history p {
-    padding: 10px;
-    line-height: 1.5;
-}
-
-.history img {
-    width: 100%;
-    height: auto;
-    border: 3px solid var(--secondary-color);
-    padding: 5px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-}
-
-/* ADVENTURE SECTION */
-
-.adventure {
-    padding: 20px;
-    margin: 15px 0;
-    background-color: #eaf6fa;
-}
-
-.adventure h2 {
-    margin-bottom: 20px;
-}
-
-/* FIVE IMAGES HORIZONTAL LAYOUT */
-
-.adventure-images {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 12px;
-}
-
-.adventure-images figure {
-    flex: 1;
     text-align: center;
 }
 
-.adventure-images img {
+.history img,
+.adventure-images img,
+.employee-profiles img {
     width: 100%;
-    height: 110px;
-    object-fit: cover;
-    border: 3px solid var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    padding: 4px;
 }
 
-.adventure-images figcaption {
-    font-size: 12px;
-    margin-top: 8px;
-    font-weight: bold;
+/* ADVENTURE */
+.adventure {
+    margin: 40px 0;
+}
+
+.adventure h2,
+.employee-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.adventure-images,
+.employee-profiles {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    text-align: center;
+}
+
+.adventure-images figure,
+.employee-profiles figure {
+    flex: 1;
+}
+
+.adventure-images img {
+    height: 130px;
+    object-fit: cover;
+}
+
+/* CONTACT PAGE */
+.contact-page {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.company-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.company-map iframe {
+    width: 100%;
+    height: 350px;
+    border: 1px solid var(--primary-color);
+}
+
+.contact-form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 10px;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    padding: 8px;
+    font: inherit;
+}
+
+.contact-form-section fieldset {
+    border: none;
+}
+
+.contact-form-section fieldset label {
+    display: block;
+    margin: 8px 0;
+}
+
+.newsletter {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.contact-form-section button {
+    padding: 10px;
+    background: var(--accent2-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    cursor: pointer;
+}
+
+.contact-form-section button:hover {
+    background: var(--accent1-color);
+}
+
+/* EMPLOYEE PROFILES */
+.employee-section {
+    padding: 15px;
+    margin: 30px 0;
+    border: 1px solid #777;
+    background: #f5f5f5;
+}
+
+.employee-profiles img {
+    max-width: 220px;
+    height: 120px;
+    object-fit: cover;
 }
 
 /* FOOTER */
-
 footer {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background: var(--accent2-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: var(--primary-color);
-    color: white;
-    padding: 15px;
-}
-
-footer p {
-    font-size: 14px;
 }
 
 .socialmedia {
     display: flex;
-    justify-content: flex-end;
-    align-items: center;
     gap: 12px;
 }
 
@@ -221,7 +263,50 @@ footer p {
 }
 
 .socialmedia img {
-    display: block;
-    width: 30px;
-    height: 30px;
+    width: 35px;
+    height: 35px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media screen and (max-width: 650px) {
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .hero article {
+        position: relative;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+    }
+
+    .history,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .history h2 {
+        grid-column: 1;
+    }
+
+    .adventure-images,
+    .employee-profiles {
+        flex-wrap: wrap;
+    }
+
+    .employee-profiles {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
 }
