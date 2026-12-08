@@ -4,39 +4,188 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WDD 130 | Jeffrey Oluwapelumi Ogunsusi</title>
-    <meta name="description" content="Jeffrey Oluwapelumi Ogunsusi's WDD 130 course home page showcasing web development coursework and projects.">
+
+    <title>Home | Whitewater Rafting Adventures</title>
+
+    <meta name="description" content="Discover exciting whitewater rafting adventures. Join our experienced guides for safe and unforgettable river trips.">
+
     <meta name="author" content="Jeffrey Oluwapelumi Ogunsusi">
-    <link rel="stylesheet" href="styles/styles.css">
+
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <a href="#">Home</a>
-            <a href="wwr">Rafting Website</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="brand">
+            <img src="images/rafting-hero.jpg" alt="Whitewater Rafting logo">
+            <h2>Whitewater Adventures</h2>
+        </div>
+
+        <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
+
     </header>
 
     <main>
-        <h1>WDD 130 | Jeffrey Oluwapelumi Ogunsusi</h1>
 
-        <img src="images/profile.jpg" alt="Jeffrey Oluwapelumi Ogunsusi">
+        <!-- HERO SECTION -->
+        <section class="home-hero">
 
-        <p>Hello! My name is Jeffrey Oluwapelumi Ogunsusi. I am a student learning web development through WDD 130. I enjoy learning new skills, creating new things, and building websites.</p>
+            <img src="images/happy-client.jpg" alt="People enjoying a whitewater rafting adventure">
+
+            <div class="hero-copy">
+                <h1>Experience the Adventure of a Lifetime!</h1>
+
+                <p>
+                    Discover the excitement of whitewater rafting.
+                    Enjoy beautiful rivers, thrilling rapids, and
+                    unforgettable adventures with our experienced guides.
+                </p>
+
+                <a href="trips.html" class="cta-button">
+                    Explore Our Trips
+                </a>
+            </div>
+
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="intro-section">
+
+            <div>
+                <h2>Welcome to Whitewater Adventures</h2>
+
+                <p>
+                    Whitewater rafting is an exciting outdoor recreation
+                    activity that involves navigating a non-motorized
+                    inflatable raft through flowing rivers and rapids.
+                    It offers an amazing opportunity to enjoy nature,
+                    challenge yourself, and create lasting memories.
+                </p>
+
+                <p>
+                    At Whitewater Adventures, we provide memorable river
+                    experiences for individuals, families, and groups.
+                    Our experienced guides help make every trip enjoyable
+                    and safety-conscious.
+                </p>
+            </div>
+
+            <img src="images/rafting17_600.jpg" alt="Rafting team preparing for a river adventure">
+
+        </section>
+
+        <!-- WHY CHOOSE US -->
+        <section class="home-features">
+
+            <article class="feature-card">
+
+                <img src="images/rafting18_600.jpg" alt="Experienced rafting guide">
+
+                <h2>Experienced Guides</h2>
+
+                <p>
+                    Our guides help you enjoy your adventure while
+                    following important river safety practices.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <img src="images/rafting49_600.jpg" alt="Beautiful river surrounded by nature">
+
+                <h2>Beautiful Locations</h2>
+
+                <p>
+                    Explore wonderful river environments and enjoy
+                    unforgettable views along the journey.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter-inner">
+
+            <div>
+                <h2>Stay Updated!</h2>
+
+                <p>
+                    Subscribe to receive updates about our rafting
+                    adventures, upcoming trips, and special offers.
+                </p>
+            </div>
+
+            <form action="#" method="get">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <button type="submit">Subscribe</button>
+
+            </form>
+
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="closing-cta">
+
+            <div>
+                <h2>Your Next Adventure Starts Here!</h2>
+
+                <p>
+                    Whether you are a beginner or an experienced
+                    adventurer, there is a rafting experience waiting
+                    for you.
+                </p>
+            </div>
+
+            <a href="trips.html" class="cta-button">
+                View Our Trips
+            </a>
+
+        </section>
+
     </main>
 
-    <aside>
-        <h2>Nigeria</h2>
+    <!-- FOOTER -->
+    <footer class="site-footer">
 
-        <img src="images/nigeria.jpg" alt="Beautiful landscape in Nigeria">
+        <p>
+            © 2026 Whitewater Adventures |
+            Jeffrey Oluwapelumi Ogunsusi
+        </p>
 
-        <p>Nigeria is a country in West Africa known for its diverse cultures, rich history, vibrant cities, and natural landscapes. It is one of the most populous countries in Africa and is well known for its music, entertainment, and cultural influence.</p>
-    </aside>
+        <div class="socialmedia">
 
-    <footer>
-        <p>©2026 | Jeffrey Oluwapelumi Ogunsusi | Nigeria</p>
+            <a href="https://facebook.com" aria-label="Facebook">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://instagram.com" aria-label="Instagram">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+
+            <a href="https://twitter.com" aria-label="Twitter">
+                <img src="images/twitter.svg" alt="Twitter">
+            </a>
+
+        </div>
+
     </footer>
+
 </body>
 
 </html>
